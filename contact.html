@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Force Fitness - Premium Gym & Health Club in Wakad, Pune</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F9FA;
+            color: #4B5563;
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 0 20px 10px rgba(37, 211, 102, 0);
+            }
+        }
+
+        @keyframes pulseCall {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(214, 27, 83, 0.6);
+            }
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 0 20px 10px rgba(214, 27, 83, 0);
+            }
+        }
+
+        .animate-whatsapp {
+            animation: pulseGlow 2s infinite ease-in-out;
+        }
+
+        .animate-call-pulse {
+            animation: pulseCall 2.5s infinite ease-in-out;
+        }
+    </style>
+</head>
+
+<body class="flex flex-col min-h-screen antialiased selection:bg-[#D61B53] selection:text-white">
+
+    <header class="bg-[#111827] text-white sticky top-0 z-50 shadow-xl border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-22 py-4">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="flex items-center space-x-2 group">
+                        <div class="w-10 h-10 bg-[#D61B53] rounded-lg flex items-center justify-center transform group-hover:rotate-12 transition duration-300 shadow-md shadow-pink-900/40">
+                            <i class="fa-solid fa-dumbbell text-xl text-white"></i>
+                        </div>
+                        <span class="text-2xl font-black tracking-tighter text-white">FORCE<span class="text-[#D61B53]">FITNESS</span></span>
+                    </a>
+                </div>
+                <nav class="hidden lg:block">
+                    <ul class="flex space-x-8 font-semibold">
+                        <li><a href="index.html" class="text-gray-300 hover:text-[#D61B53] transition duration-300 pb-1 text-sm uppercase tracking-wider">Home</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-[#D61B53] transition duration-300 pb-1 text-sm uppercase tracking-wider">About Us</a></li>
+                        <li><a href="programs.html" class="text-gray-300 hover:text-[#D61B53] transition duration-300 pb-1 text-sm uppercase tracking-wider">Programs</a></li>
+                        <li><a href="trainers.html" class="text-gray-300 hover:text-[#D61B53] transition duration-300 pb-1 text-sm uppercase tracking-wider">Our Trainers</a></li>
+                        <li><a href="plans.html" class="text-gray-300 hover:text-[#D61B53] transition duration-300 pb-1 text-sm uppercase tracking-wider">Membership Plans</a></li>
+                        <li><a href="contact.html" class="text-[#D61B53] font-bold border-b-2 border-[#D61B53] pb-1 text-sm uppercase tracking-wider">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="hidden lg:block">
+                    <a href="contact.html" class="inline-block bg-gradient-to-r from-[#D61B53] to-[#e62c64] hover:from-[#b51443] hover:to-[#D61B53] text-white px-6 py-3 rounded-xl font-bold text-sm tracking-wide uppercase transition-all duration-300 transform hover:-translate-y-0.5 shadow-lg shadow-pink-900/30">
+                        Get Started <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+                <div class="lg:hidden">
+                    <button id="mobile-menu-toggle" class="text-gray-300 hover:text-white focus:outline-none p-2 rounded-lg bg-gray-800 transition">
+                        <i id="menu-icon" class="fa-solid fa-bars text-xl w-6 text-center"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu-drawer" class="hidden lg:hidden bg-[#111827] border-t border-gray-800 px-4 py-4 space-y-2 shadow-inner transition-all duration-300">
+            <a href="index.html" class="block px-4 py-3 rounded-md text-base text-gray-300 hover:text-white hover:bg-gray-800 uppercase tracking-wider transition">Home</a>
+            <a href="about.html" class="block px-4 py-3 rounded-md text-base text-gray-300 hover:text-white hover:bg-gray-800 uppercase tracking-wider transition">About Us</a>
+            <a href="programs.html" class="block px-4 py-3 rounded-md text-base text-gray-300 hover:text-white hover:bg-gray-800 uppercase tracking-wider transition">Programs</a>
+            <a href="trainers.html" class="block px-4 py-3 rounded-md text-base text-gray-300 hover:text-white hover:bg-gray-800 uppercase tracking-wider transition">Our Trainers</a>
+            <a href="plans.html" class="block px-4 py-3 rounded-md text-base text-gray-300 hover:text-white hover:bg-gray-800 uppercase tracking-wider transition">Membership Plans</a>
+            <a href="contact.html" class="block px-4 py-3 rounded-md text-base text-[#D61B53] bg-gray-900 font-bold uppercase tracking-wider transition">Contact</a>
+
+            <div class="pt-4 border-t border-gray-800">
+                <a href="contact.html" class="block text-center bg-[#D61B53] hover:bg-[#b51443] text-white py-3 rounded-xl font-bold uppercase tracking-wider text-sm transition shadow-lg">
+                    Join Force Gym Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-[#111827] text-white py-20 text-center relative">
+        <div class="max-w-7xl mx-auto px-4">
+            <h1 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight">Connect With Force Fitness</h1>
+            <p class="text-gray-400 mt-2 max-w-xl mx-auto text-sm sm:text-base">Visit our high-end fitness facility in Wakad or dispatch a direct line request instantly.</p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+            <div>
+                <h2 class="text-2xl font-extrabold text-[#111827] mb-6 uppercase">Wakad Training Hub HQ</h2>
+                <p class="text-gray-600 text-sm leading-relaxed mb-8">
+                    We are conveniently established on the 2nd Floor of Prime City Centre, positioned directly across from Datta Mandir Road in Shankar Kalat Nagar. Our central positioning ensures direct accessibility for residents navigating from surrounding Wakad, Hinjawadi, and Pimple Saudagar corridors.
+                </p>
+
+                <div class="space-y-6 mb-8">
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-pink-100 rounded-md flex items-center justify-center text-[#D61B53] text-lg mr-4 flex-shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-[#111827]">Physical Complex Address</h4>
+                            <p class="text-gray-600 text-sm mt-1">C2, 2nd Floor, Prime City Centre, Opp. Datta Mandir Rd, Shankar Kalat Nagar, Wakad, Pune, Maharashtra 411057</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-amber-100 rounded-md flex items-center justify-center text-[#F5A300] text-lg mr-4 flex-shrink-0">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-[#111827]">Direct Mobile Telephony</h4>
+                            <p class="text-gray-600 text-sm mt-1">+91 99221 48295 / +91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-pink-100 rounded-md flex items-center justify-center text-[#D61B53] text-lg mr-4 flex-shrink-0">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-[#111827]">Electronic Mailing Queries</h4>
+                            <p class="text-gray-600 text-sm mt-1">connect@forcefitnesswakad.com / info@forcefitnesswakad.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 border border-gray-200 p-6 rounded-xl">
+                    <h3 class="font-bold text-[#111827] text-lg mb-2 flex items-center">
+                        <i class="fa-brands fa-whatsapp text-[#25D366] mr-2 text-xl"></i> Instant WhatsApp Dispatch
+                    </h3>
+                    <p class="text-gray-600 text-xs leading-relaxed mb-4">Want real-time response layouts regarding pricing promotions or class schedules? Click below to chat directly with our front desk coordinators.</p>
+                    <a href="https://wa.me/919922148295?text=Hi%20Force%20Fitness%20Wakad,%20I'm%20interested%20in%20obtaining%20information%20on%20membership%20plans%20and%20booking%20a%20free%20trial." target="_blank" class="inline-flex items-center bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-xs uppercase px-5 py-3 rounded-md transition tracking-wider shadow-md">
+                        Launch Chat Window <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-2x"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-[#F8F9FA] p-8 sm:p-10 rounded-2xl border border-[#E5E7EB] shadow-sm">
+                <h3 class="text-xl font-bold text-[#111827] mb-2 uppercase">Request a callback</h3>
+                <p class="text-gray-500 text-xs mb-6">Complete your technical indicators below and our transformation consultants will reach out inside 12 operational hours.</p>
+
+                <form action="#" method="POST" class="space-y-5">
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Full Legal Name</label>
+                        <input type="text" required placeholder="e.g. Rahul Deshmukh" class="w-full bg-white border border-[#E5E7EB] rounded px-4 py-3 text-sm focus:outline-none focus:border-[#D61B53] text-[#111827]" />
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Mobile Contact Phone</label>
+                            <input type="tel" required placeholder="e.g. +91 9999999999" class="w-full bg-white border border-[#E5E7EB] rounded px-4 py-3 text-sm focus:outline-none focus:border-[#D61B53] text-[#111827]" />
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Email Address</label>
+                            <input type="email" required placeholder="name@domain.com" class="w-full bg-white border border-[#E5E7EB] rounded px-4 py-3 text-sm focus:outline-none focus:border-[#D61B53] text-[#111827]" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Preferred Program Select</label>
+                        <select class="w-full bg-white border border-[#E5E7EB] rounded px-4 py-3 text-sm focus:outline-none focus:border-[#D61B53] text-[#111827]">
+                            <option>Commercial Weight Training</option>
+                            <option>Cardiovascular Endurance Hub</option>
+                            <option>Zumba & Aerobic Classes</option>
+                            <option>Yoga & Mind Mobility</option>
+                            <option>Elite 1-on-1 Personal Training</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Detailed Message / Objectives</label>
+                        <textarea rows="4" placeholder="Describe your primary fitness milestones..." class="w-full bg-white border border-[#E5E7EB] rounded px-4 py-3 text-sm focus:outline-none focus:border-[#D61B53] text-[#111827]"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-[#111827] hover:bg-gray-800 text-white font-bold uppercase tracking-wider py-4 rounded text-xs transition duration-300 shadow-md">Submit Consultation Request</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="w-full h-96 bg-gray-200 border-t border-[#E5E7EB] relative">
+        <div class="absolute inset-0 bg-cover bg-center flex items-center justify-center opacity-80" style="background-image: url('https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=1200&auto=format&fit=crop');">
+            <div class="bg-white p-6 rounded-lg shadow-xl border border-gray-200 text-center max-w-sm mx-4 relative z-10">
+                <i class="fa-solid fa-map-location-dot text-3xl text-[#D61B53] mb-2"></i>
+                <h4 class="font-bold text-[#111827]">Prime City Centre complex</h4>
+                <p class="text-xs text-gray-500 mt-1 mb-3">Opposite Datta Mandir Road, Shankar Kalat Nagar, Wakad</p>
+                <a href="https://maps.google.com" target="_blank" class="text-xs font-bold text-[#D61B53] uppercase tracking-wider hover:underline">Get Navigation Directions <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#111827] text-gray-400 pt-16 pb-8 border-t-4 border-[#D61B53]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+            <div>
+                <div class="flex items-center space-x-2 mb-4">
+                    <div class="w-8 h-8 bg-[#D61B53] rounded flex items-center justify-center"><i class="fa-solid fa-dumbbell text-sm text-white"></i></div>
+                    <span class="text-xl font-black tracking-tight text-white">FORCE<span class="text-[#D61B53]">FITNESS</span></span>
+                </div>
+                <p class="text-sm leading-relaxed mb-6 text-gray-400">
+                    Wakad's premier training club destination. Equipped with high-end commercial strength matrices, cardio lines, and professional group exercise mirror halls.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="https://instagram.com" target="_blank" class="w-10 h-10 rounded-xl bg-gray-800 text-gray-300 flex items-center justify-center hover:bg-[#D61B53] hover:text-white transform hover:-translate-y-1 transition duration-300 shadow-md"><i class="fa-brands fa-instagram text-lg"></i></a>
+                    <a href="https://facebook.com" target="_blank" class="w-10 h-10 rounded-xl bg-gray-800 text-gray-300 flex items-center justify-center hover:bg-[#D61B53] hover:text-white transform hover:-translate-y-1 transition duration-300 shadow-md"><i class="fa-brands fa-facebook-f text-lg"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="w-10 h-10 rounded-xl bg-gray-800 text-gray-300 flex items-center justify-center hover:bg-[#D61B53] hover:text-white transform hover:-translate-y-1 transition duration-300 shadow-md"><i class="fa-brands fa-youtube text-lg"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-white font-bold text-md uppercase tracking-wider mb-5 border-l-4 border-[#F5A300] pl-3">Explore Centers</h3>
+                <ul class="space-y-3 text-sm font-medium">
+                    <li><a href="index.html" class="hover:text-white text-gray-400 transition duration-200 flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-[#D61B53]"></i> Home Hub Dashboard</a></li>
+                    <li><a href="about.html" class="hover:text-white text-gray-400 transition duration-200 flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-[#D61B53]"></i> About Our Facility</a></li>
+                    <li><a href="programs.html" class="hover:text-white text-gray-400 transition duration-200 flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-[#D61B53]"></i> Performance Classes</a></li>
+                    <li><a href="trainers.html" class="hover:text-white text-gray-400 transition duration-200 flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-[#D61B53]"></i> Expert Coaching Team</a></li>
+                    <li><a href="plans.html" class="hover:text-white text-gray-400 transition duration-200 flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-[#D61B53]"></i> Tier Packages & FAQ</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-bold text-md uppercase tracking-wider mb-5 border-l-4 border-[#F5A300] pl-3">Club Timing</h3>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li class="flex justify-between items-center"><span class="font-medium">Monday - Saturday:</span> <span class="text-white font-bold bg-gray-800 px-2 py-1 rounded text-xs">05:30 AM - 10:00 PM</span></li>
+                    <li class="pt-2 text-xs border-t border-gray-800 text-[#F5A300] flex items-center"><i class="fa-solid fa-circle-info mr-2"></i> Free secure multi-level parking included</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-bold text-md uppercase tracking-wider mb-5 border-l-4 border-[#F5A300] pl-3">Headquarters Address</h3>
+                <p class="text-sm leading-relaxed mb-4 text-gray-300 flex items-start">
+                    <i class="fa-solid fa-location-dot text-[#D61B53] mt-1 mr-3 text-base flex-shrink-0"></i>
+                    <span>C2, 2nd Floor, Prime City Centre, Opp. Datta Mandir Rd, Shankar Kalat Nagar, Wakad, Pune, Maharashtra 411057</span>
+                </p>
+                <p class="text-sm text-gray-300 font-bold flex items-center mb-2">
+                    <i class="fa-solid fa-phone text-[#D61B53] mr-3 text-sm"></i> +91 99221 48295
+                </p>
+                <p class="text-sm text-gray-400 flex items-center">
+                    <i class="fa-solid fa-envelope text-[#D61B53] mr-3 text-sm"></i> connect@forcefitnesswakad.com
+                </p>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-gray-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500">
+            <p class="mb-4 sm:mb-0">© 2026 Force Fitness India. Developed to International High-Performance Club Standards.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-white transition">Privacy Management</a>
+                <a href="#" class="hover:text-white transition">Terms of Enrollment</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col space-y-3">
+        <a href="tel:+919922148295" class="animate-call-pulse w-14 h-14 bg-[#D61B53] text-white rounded-full flex items-center justify-center shadow-2xl text-xl hover:bg-[#b51443] transition duration-300 transform hover:scale-110" title="Call Front Desk">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="https://wa.me/919922148295?text=Hi%20Force%20Fitness%20Wakad,%20I'm%20interested%20in%20obtaining%20information%20on%20membership%20plans%20and%20booking%20a%20free%20trial." target="_blank" class="animate-whatsapp w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl text-2xl hover:bg-[#20ba5a] transition duration-300 transform hover:scale-110" title="Chat on WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script>
+        const btnToggle = document.getElementById('mobile-menu-toggle');
+        const drawerMenu = document.getElementById('mobile-menu-drawer');
+        const iconMenu = document.getElementById('menu-icon');
+
+        btnToggle.addEventListener('click', () => {
+            drawerMenu.classList.toggle('hidden');
+            if (drawerMenu.classList.contains('hidden')) {
+                iconMenu.className = "fa-solid fa-bars text-xl w-6 text-center";
+            } else {
+                iconMenu.className = "fa-solid fa-xmark text-xl w-6 text-center";
+            }
+        });
+    </script>
+</body>
+
+</html>

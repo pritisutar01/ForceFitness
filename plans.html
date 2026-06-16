@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Force Fitness - Premium Gym & Health Club in Wakad, Pune</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Smooth animations and styling overrides -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F9FA;
+            color: #4B5563;
+        }
+        @keyframes pulseGlow {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            50% { transform: scale(1.05); box-shadow: 0 0 20px 10px rgba(37, 211, 102, 0); }
+        }
+        @keyframes pulseCall {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(214, 27, 83, 0.6); }
+            50% { transform: scale(1.05); box-shadow: 0 0 20px 10px rgba(214, 27, 83, 0); }
+        }
+        .animate-whatsapp {
+            animation: pulseGlow 2s infinite ease-in-out;
+        }
+        .animate-call-pulse {
+            animation: pulseCall 2.5s infinite ease-in-out;
+        }
+        .form-overlay-animate {
+            animation: popSuccess 0.40s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+        @keyframes popSuccess {
+            0% { transform: scale(0.85); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen antialiased selection:bg-[#D61B53] selection:text-white">
+
+    <!-- Premium Navigation Bar -->
+    <header class="bg-[#111827] text-white sticky top-0 z-50 shadow-xl border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-22 py-4">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="flex items-center space-x-2 group">
+                        <div class="w-10 h-10 bg-[#D61B53] rounded-lg flex items-center justify-center transform group-hover:rotate-12 transition duration-300 shadow-md shadow-pink-900/40">
+                            <i class="fa-solid fa-dumbbell text-xl text-white"></i>
+                        </div>
+                        <span class="text-2xl font-black tracking-tighter text-white">FORCE<span class="text-[#D61B53]">FITNESS</span></span>
+                    </a>
+                </div>
+                <nav class="hidden lg:block">
+                    <ul class="flex space-x-8 font-semibold">
+                        <li><a href="index.html" class="text-gray-300 hover:text-[#D61B53] transition duration-300 pb-1 text-sm uppercase tracking-wider">Home</a></li>
+<li><a href="about.html" class="text-gray-300 hover:text-[#D61B53] transition duration-300 pb-1 text-sm uppercase tracking-wider">About Us</a></li>
+<li><a href="programs.html" class="text-gray-300 hover:text-[#D61B53] transition duration-300 pb-1 text-sm uppercase tracking-wider">Programs</a></li>
+<li><a href="trainers.html" class="text-gray-300 hover:text-[#D61B53] transition duration-300 pb-1 text-sm uppercase tracking-wider">Our Trainers</a></li>
+<li><a href="plans.html" class="text-[#D61B53] font-bold border-b-2 border-[#D61B53] pb-1 text-sm uppercase tracking-wider">Membership Plans</a></li>
+<li><a href="contact.html" class="text-gray-300 hover:text-[#D61B53] transition duration-300 pb-1 text-sm uppercase tracking-wider">Contact</a></li>
+
+                    </ul>
+                </nav>
+                <div class="hidden lg:block">
+                    <a href="contact.html" class="inline-block bg-gradient-to-r from-[#D61B53] to-[#e62c64] hover:from-[#b51443] hover:to-[#D61B53] text-white px-6 py-3 rounded-xl font-bold text-sm tracking-wide uppercase transition-all duration-300 transform hover:-translate-y-0.5 shadow-lg shadow-pink-900/30">
+                        Get Started <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+                <!-- Mobile structural menu triggers -->
+                <div class="lg:hidden">
+                    <button id="mobile-menu-toggle" class="text-gray-300 hover:text-white focus:outline-none p-2 rounded-lg bg-gray-800 transition">
+                        <i id="menu-icon" class="fa-solid fa-bars text-xl w-6 text-center"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Animated Mobile Navigation Slider Matrix -->
+        <div id="mobile-menu-drawer" class="hidden lg:hidden bg-[#111827] border-t border-gray-800 px-4 py-4 space-y-2 shadow-inner transition-all duration-300">
+            <a href="index.html" class="block px-4 py-3 rounded-md text-base text-gray-300 hover:text-white hover:bg-gray-800 uppercase tracking-wider transition">Home</a>
+<a href="about.html" class="block px-4 py-3 rounded-md text-base text-gray-300 hover:text-white hover:bg-gray-800 uppercase tracking-wider transition">About Us</a>
+<a href="programs.html" class="block px-4 py-3 rounded-md text-base text-gray-300 hover:text-white hover:bg-gray-800 uppercase tracking-wider transition">Programs</a>
+<a href="trainers.html" class="block px-4 py-3 rounded-md text-base text-gray-300 hover:text-white hover:bg-gray-800 uppercase tracking-wider transition">Our Trainers</a>
+<a href="plans.html" class="block px-4 py-3 rounded-md text-base text-[#D61B53] bg-gray-900 font-bold uppercase tracking-wider transition">Membership Plans</a>
+<a href="contact.html" class="block px-4 py-3 rounded-md text-base text-gray-300 hover:text-white hover:bg-gray-800 uppercase tracking-wider transition">Contact</a>
+
+            <div class="pt-4 border-t border-gray-800">
+                <a href="contact.html" class="block text-center bg-[#D61B53] hover:bg-[#b51443] text-white py-3 rounded-xl font-bold uppercase tracking-wider text-sm transition shadow-lg">
+                    Join Force Gym Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header Area Container -->
+    <section class="bg-[#111827] text-white py-20 text-center relative border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <h1 class="text-4xl sm:text-5xl font-black uppercase tracking-tight">MEMBERSHIP ACCESS LAYERS</h1>
+            <p class="text-gray-400 mt-3 max-w-xl mx-auto text-sm sm:text-base">Transparent enrollment rates without hidden maintenance charges or unexpected sign-up deductions.</p>
+        </div>
+    </section>
+
+    <!-- Optimized Tier Pricing Tables Grid Area -->
+    <section class="py-24 bg-[#F8F9FA]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                
+                <!-- Plan Tier Component 1 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-[#E5E7EB] p-8 flex flex-col justify-between relative transform hover:scale-[1.02] transition duration-300">
+                    <div>
+                        <h3 class="text-lg font-bold text-[#111827] uppercase">Starter Base</h3>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-6">1-Month Continuous Pass</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-black text-[#111827]">₹2,500</span>
+                            <span class="text-sm text-gray-400 font-semibold">/ month</span>
+                        </div>
+                        <ul class="space-y-4 text-sm text-gray-600 mb-8 font-medium">
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> Core Weight Conditioning Floor Entry</li>
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> Full Commercial Cardio Area Usage</li>
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> Locker Facilities & Hot Showers</li>
+                            <li class="text-gray-300 line-through"><i class="fa-solid fa-square-xmark mr-2"></i> Mirrored Studio Group Dance Entry</li>
+                            <li class="text-gray-300 line-through"><i class="fa-solid fa-square-xmark mr-2"></i> Custom Macro Meal Blueprints</li>
+                        </ul>
+                    </div>
+                    <a href="contact.html?selected_tier=starter" class="block text-center border-2 border-[#111827] text-[#111827] font-bold py-3 rounded-xl hover:bg-[#111827] hover:text-white transition uppercase text-xs tracking-wider">Select Starter</a>
+                </div>
+
+                <!-- Plan Tier Component 2 -->
+                <div class="bg-white rounded-2xl shadow-xl border-2 border-[#D61B53] p-8 flex flex-col justify-between relative transform hover:scale-[1.03] transition duration-300">
+                    <span class="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2 bg-[#D61B53] text-white text-xs font-black uppercase tracking-widest px-4 py-1.5 rounded-full shadow-md">Most Recommended</span>
+                    <div>
+                        <h3 class="text-lg font-bold text-[#111827] uppercase">Value Quarterly</h3>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-6">3-Month Strategic Block</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-black text-[#111827]">₹6,500</span>
+                            <span class="text-sm text-gray-400 font-semibold">/ total Package</span>
+                            <div class="text-xs text-emerald-600 font-bold mt-1.5"><i class="fa-solid fa-tags mr-1"></i> Saves ₹1,000 on baseline tracking</div>
+                        </div>
+                        <ul class="space-y-4 text-sm text-gray-600 mb-8 font-medium">
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> Core Weight Conditioning Floor Entry</li>
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> Full Commercial Cardio Area Usage</li>
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> Locker Facilities & Hot Showers</li>
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> Mirrored Studio Group Dance Entry</li>
+                            <li class="text-gray-300 line-through"><i class="fa-solid fa-square-xmark mr-2"></i> Personalized Macro Nutrition Guides</li>
+                        </ul>
+                    </div>
+                    <a href="contact.html?selected_tier=quarterly" class="block text-center bg-[#D61B53] hover:bg-[#b51443] text-white font-bold py-3 rounded-xl transition uppercase text-xs tracking-wider shadow-md shadow-pink-900/30">Select Value Tier</a>
+                </div>
+
+                <!-- Plan Tier Component 3 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-[#E5E7EB] p-8 flex flex-col justify-between relative transform hover:scale-[1.02] transition duration-300">
+                    <div>
+                        <h3 class="text-lg font-bold text-[#111827] uppercase">Force Elite Annual</h3>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-6">12-Month Performance Pass</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-black text-[#111827]">₹18,000</span>
+                            <span class="text-sm text-gray-400 font-semibold">/ 12 months</span>
+                            <div class="text-xs text-emerald-600 font-bold mt-1.5"><i class="fa-solid fa-bolt mr-1"></i> Highly Economical (₹1,500/Mo)</div>
+                        </div>
+                        <ul class="space-y-4 text-sm text-gray-600 mb-8 font-medium">
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> 365 Days Unrestricted Floor Access</li>
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> Continuous Mirror Studio Group Entry</li>
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> 2 Complete Body Fat Composition Matrix Reviews</li>
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> Personalized Macro Nutrition Guides</li>
+                            <li><i class="fa-solid fa-square-check text-[#D61B53] mr-2"></i> 4 Free Trial Event Passes for Friends</li>
+                        </ul>
+                    </div>
+                    <a href="contact.html?selected_tier=annual" class="block text-center border-2 border-[#111827] text-[#111827] font-bold py-3 rounded-xl hover:bg-[#111827] hover:text-white transition uppercase text-xs tracking-wider">Select Annual Pass</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Structural Accordion FAQ Area Component -->
+    <section class="py-24 bg-white border-t border-[#E5E7EB]">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-2xl sm:text-3xl font-black text-[#111827] uppercase tracking-tight">FREQUENTLY ASKED QUESTIONS</h3>
+                <div class="w-12 h-1 bg-[#F5A300] mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Question Block 1 -->
+                <div class="bg-[#F8F9FA] rounded-xl border border-[#E5E7EB] overflow-hidden">
+                    <button class="w-full text-left p-6 font-bold text-[#111827] flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                        <span><i class="fa-solid fa-circle-question text-[#D61B53] mr-3"></i> Are there any hidden registration or complex upkeep charges?</span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-white">
+                        <p class="p-6 text-sm text-gray-500 leading-relaxed border-t border-gray-100">
+                            Absolutely not. Force Fitness strictly maintains direct and honest communication guidelines. The enrollment pricing stated in our charts outlines the complete cost, covering all facility maintenance allocations natively.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question Block 2 -->
+                <div class="bg-[#F8F9FA] rounded-xl border border-[#E5E7EB] overflow-hidden">
+                    <button class="w-full text-left p-6 font-bold text-[#111827] flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                        <span><i class="fa-solid fa-circle-question text-[#D61B53] mr-3"></i> Is secure space available for parking layout needs?</span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-white">
+                        <p class="p-6 text-sm text-gray-500 leading-relaxed border-t border-gray-100">
+                            Yes, Prime City Centre offers secure and dedicated parking spaces for vehicles right inside and at the front boundaries of the complex, built for comfortable daily accessibility.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question Block 3 -->
+                <div class="bg-[#F8F9FA] rounded-xl border border-[#E5E7EB] overflow-hidden">
+                    <button class="w-full text-left p-6 font-bold text-[#111827] flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                        <span><i class="fa-solid fa-circle-question text-[#D61B53] mr-3"></i> Can I pause my program tier contract if I go out of town?</span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-200"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-white">
+                        <p class="p-6 text-sm text-gray-500 leading-relaxed border-t border-gray-100">
+                            Yes, our Annual Plan profiles can be frozen for a maximum span of up to 30 days total via prior written notification or live front-desk authorization before departure.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('.fa-chevron-down');
+            
+            if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+                content.style.maxHeight = '0px';
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                // close all sibling contents for clean accordion workflow
+                document.querySelectorAll('.max-h-0').forEach(el => el.style.maxHeight = '0px');
+                document.querySelectorAll('.fa-chevron-down').forEach(ic => ic.style.transform = 'rotate(0deg)');
+                
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+
+    <!-- Professional Structural Footer Block -->
+    <footer class="bg-[#111827] text-gray-400 pt-16 pb-8 border-t-4 border-[#D61B53]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+            <div>
+                <div class="flex items-center space-x-2 mb-4">
+                    <div class="w-8 h-8 bg-[#D61B53] rounded flex items-center justify-center"><i class="fa-solid fa-dumbbell text-sm text-white"></i></div>
+                    <span class="text-xl font-black tracking-tight text-white">FORCE<span class="text-[#D61B53]">FITNESS</span></span>
+                </div>
+                <p class="text-sm leading-relaxed mb-6 text-gray-400">
+                    Wakad's premier training club destination. Equipped with high-end commercial strength matrices, cardio lines, and professional group exercise mirror halls.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="https://instagram.com" target="_blank" class="w-10 h-10 rounded-xl bg-gray-800 text-gray-300 flex items-center justify-center hover:bg-[#D61B53] hover:text-white transform hover:-translate-y-1 transition duration-300 shadow-md"><i class="fa-brands fa-instagram text-lg"></i></a>
+                    <a href="https://facebook.com" target="_blank" class="w-10 h-10 rounded-xl bg-gray-800 text-gray-300 flex items-center justify-center hover:bg-[#D61B53] hover:text-white transform hover:-translate-y-1 transition duration-300 shadow-md"><i class="fa-brands fa-facebook-f text-lg"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="w-10 h-10 rounded-xl bg-gray-800 text-gray-300 flex items-center justify-center hover:bg-[#D61B53] hover:text-white transform hover:-translate-y-1 transition duration-300 shadow-md"><i class="fa-brands fa-youtube text-lg"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="text-white font-bold text-md uppercase tracking-wider mb-5 border-l-4 border-[#F5A300] pl-3">Explore Centers</h3>
+                <ul class="space-y-3 text-sm font-medium">
+                    <li><a href="index.html" class="hover:text-white text-gray-400 transition duration-200 flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-[#D61B53]"></i> Home Hub Dashboard</a></li>
+                    <li><a href="about.html" class="hover:text-white text-gray-400 transition duration-200 flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-[#D61B53]"></i> About Our Facility</a></li>
+                    <li><a href="programs.html" class="hover:text-white text-gray-400 transition duration-200 flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-[#D61B53]"></i> Performance Classes</a></li>
+                    <li><a href="trainers.html" class="hover:text-white text-gray-400 transition duration-200 flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-[#D61B53]"></i> Expert Coaching Team</a></li>
+                    <li><a href="plans.html" class="hover:text-white text-gray-400 transition duration-200 flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-[#D61B53]"></i> Tier Packages & FAQ</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-bold text-md uppercase tracking-wider mb-5 border-l-4 border-[#F5A300] pl-3">Club Timing</h3>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li class="flex justify-between items-center"><span class="font-medium">Monday - Saturday:</span> <span class="text-white font-bold bg-gray-800 px-2 py-1 rounded text-xs">05:30 AM - 10:00 PM</span></li>
+                    <li class="flex justify-between items-center"><span class="font-medium">Sunday Sessions:</span> <span class="text-white font-bold bg-gray-800 px-2 py-1 rounded text-xs">07:00 AM - 12:00 PM</span></li>
+                    <li class="pt-2 text-xs border-t border-gray-800 text-[#F5A300] flex items-center"><i class="fa-solid fa-circle-info mr-2"></i> Free secure multi-level parking included</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-bold text-md uppercase tracking-wider mb-5 border-l-4 border-[#F5A300] pl-3">Headquarters Address</h3>
+                <p class="text-sm leading-relaxed mb-4 text-gray-300 flex items-start">
+                    <i class="fa-solid fa-location-dot text-[#D61B53] mt-1 mr-3 text-base flex-shrink-0"></i>
+                    <span>C2, 2nd Floor, Prime City Centre, Opp. Datta Mandir Rd, Shankar Kalat Nagar, Wakad, Pune, Maharashtra 411057</span>
+                </p>
+                <p class="text-sm text-gray-300 font-bold flex items-center mb-2">
+                    <i class="fa-solid fa-phone text-[#D61B53] mr-3 text-sm"></i> +91 99221 48295
+                </p>
+                <p class="text-sm text-gray-400 flex items-center">
+                    <i class="fa-solid fa-envelope text-[#D61B53] mr-3 text-sm"></i> connect@forcefitnesswakad.com
+                </p>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-gray-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500">
+            <p class="mb-4 sm:mb-0">© 2026 Force Fitness India. Developed to International High-Performance Club Standards.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-white transition">Privacy Management</a>
+                <a href="#" class="hover:text-white transition">Terms of Enrollment</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Universal Smart Contact Floating Matrix Drawer -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col space-y-3">
+        <!-- Floating Animated Phone Action Link -->
+        <a href="tel:+919922148295" class="animate-call-pulse w-14 h-14 bg-[#D61B53] text-white rounded-full flex items-center justify-center shadow-2xl text-xl hover:bg-[#b51443] transition duration-300 transform hover:scale-110" title="Call Front Desk">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+        <!-- Floating Premium Elastic WhatsApp Widget -->
+        <a href="https://wa.me/919922148295?text=Hi%20Force%20Fitness%20Wakad,%20I'm%20interested%20in%20obtaining%20information%20on%20membership%20plans%20and%20booking%20a%20free%20trial." target="_blank" class="animate-whatsapp w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl text-2xl hover:bg-[#20ba5a] transition duration-300 transform hover:scale-110" title="Chat on WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Core Navbar Trigger Scripts -->
+    <script>
+        const btnToggle = document.getElementById('mobile-menu-toggle');
+        const drawerMenu = document.getElementById('mobile-menu-drawer');
+        const iconMenu = document.getElementById('menu-icon');
+
+        btnToggle.addEventListener('click', () => {{
+            drawerMenu.classList.toggle('hidden');
+            if (drawerMenu.classList.contains('hidden')) {{
+                iconMenu.className = "fa-solid fa-bars text-xl w-6 text-center";
+            }} else {{
+                iconMenu.className = "fa-solid fa-xmark text-xl w-6 text-center";
+            }}
+        }});
+    </script>
+</body>
+</html>
